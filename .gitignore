@@ -1,0 +1,14 @@
+# Ignore Gradle build files
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+
+# Ignore Android Studio files
+.idea/
+.DS_Store
+
+# Ignore Android SDK if we install it locally (which we failed to do, but good practice)
+android-sdk/
+commandlinetools.zip
